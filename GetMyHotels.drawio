@@ -1,0 +1,450 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" version="28.0.9" pages="2">
+  <diagram name="Booking_Sequence" id="nX0X9Z1WzPQjjlzX-I-w">
+    <mxGraphModel dx="1961" dy="431" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0.5;entryY=0.508;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="244.5" y="425.5" as="sourcePoint" />
+            <mxPoint x="750" y="425.02" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-70.5" y="121" as="sourcePoint" />
+            <mxPoint x="80.5" y="121" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-3" value="User action/ UI" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-120" y="40" width="100" height="1083" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-4" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-3">
+          <mxGeometry x="45" y="77.5" width="10" height="259.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-5" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-3">
+          <mxGeometry x="45" y="359" width="10" height="695" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80.5" y="137" as="sourcePoint" />
+            <mxPoint x="244.5" y="137" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-7" value="React UI" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="31" y="40" width="100" height="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-8" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-7">
+          <mxGeometry x="45" y="81" width="10" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-9" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-7">
+          <mxGeometry x="45" y="361" width="10" height="666" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="244.5" y="151" as="sourcePoint" />
+            <mxPoint x="412.5" y="151" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-11" value="APIGateway&lt;div&gt;Node.js&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="195" y="40" width="100" height="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-11">
+          <mxGeometry x="45" y="99" width="10" height="203" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-13" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-11">
+          <mxGeometry x="45" y="370" width="11" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-14" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-11">
+          <mxGeometry x="46" y="524" width="10" height="465" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="412.5" y="166" as="sourcePoint" />
+            <mxPoint x="580.5" y="166" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-16" value="python FastAPI&lt;div&gt;BusinessLayer&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="363" y="40" width="100" height="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-17" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-16">
+          <mxGeometry x="45" y="112" width="10" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-18" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-16">
+          <mxGeometry x="45" y="545" width="10" height="392" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-19" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-16">
+          <mxGeometry x="51" y="703" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-20" value="Add commission &amp;amp;&lt;div&gt;Service charges&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" edge="1" parent="Z5eT6FOKD0qYVsjCwnTC-16" target="Z5eT6FOKD0qYVsjCwnTC-19">
+          <mxGeometry x="0.4118" y="9" relative="1" as="geometry">
+            <mxPoint x="56" y="683" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="86" y="713" />
+            </Array>
+            <mxPoint x="7" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-21" value="&lt;span style=&quot;text-align: center; float: none; display: inline !important; color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;Apply commission &amp;amp;&amp;nbsp;&lt;/span&gt;&lt;div style=&quot;font-size: 12px; text-wrap-mode: wrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 11px; text-align: center; text-wrap-mode: nowrap;&quot;&gt;services charges&lt;/span&gt;&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" edge="1" parent="Z5eT6FOKD0qYVsjCwnTC-16">
+          <mxGeometry x="0.4118" y="16" relative="1" as="geometry">
+            <mxPoint x="55" y="194" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="85" y="224" />
+            </Array>
+            <mxPoint x="60" y="224" as="targetPoint" />
+            <mxPoint x="12" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-22" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-16">
+          <mxGeometry x="51" y="208" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-23" value="Xeni travel&lt;div&gt;APIs&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="531" y="40" width="100" height="994" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-24" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-23">
+          <mxGeometry x="45" y="573" width="10" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-25" value="Stripe.js&lt;div&gt;payment initiation&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="700" y="40" width="100" height="999" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-26" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-25">
+          <mxGeometry x="45" y="379.5" width="10" height="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-27" value="TerraPay&lt;div&gt;APIs&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="869" y="40" width="100" height="992" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-28" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Z5eT6FOKD0qYVsjCwnTC-27">
+          <mxGeometry x="45" y="804" width="10" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-29" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;search for travel hotels, dates, destination, Pax&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-52" y="123" width="116" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-30" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Get&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;/ search?params&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="105" y="131" width="118" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-31" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Get/ search?params&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="266" y="146" width="118" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-32" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Get/xeni/ search?params&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="424" y="161" width="139" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-33" value="search result (base prises)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580.5" y="209" as="sourcePoint" />
+            <mxPoint x="420" y="209" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-34" value="Enriched search result" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="412.5" y="315" as="sourcePoint" />
+            <mxPoint x="244.5" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-35" value="Enriched search result" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="244.5" y="328" as="sourcePoint" />
+            <mxPoint x="80.5" y="328" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-36" value="Enriched search result" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="349" as="sourcePoint" />
+            <mxPoint x="-74" y="349" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0.49;entryY=0.498;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-70.5" y="404" as="sourcePoint" />
+            <mxPoint x="80" y="403.84400000000005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-38" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;select travel options/ enter card details&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-63" y="406" width="118" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0.51;entryY=0.746;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="412.5" as="sourcePoint" />
+            <mxPoint x="246" y="412.95000000000005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-40" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;encapsulate travel options/ enter card details&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="98" y="410" width="118" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-41" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;secured card tokenization&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="416" y="419.5" width="145" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-42" value="payment token" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry x="0.0291" y="23" relative="1" as="geometry">
+            <mxPoint x="749.5" y="508" as="sourcePoint" />
+            <mxPoint x="251" y="508" as="targetPoint" />
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-43" value="payment token" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="246" y="523" as="sourcePoint" />
+            <mxPoint x="82" y="523" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0.51;entryY=0.746;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="562" as="sourcePoint" />
+            <mxPoint x="246" y="562.45" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-45" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;POST&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt; / book {booking details, payment token}&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="98" y="557" width="118" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1" target="Z5eT6FOKD0qYVsjCwnTC-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="589" as="sourcePoint" />
+            <mxPoint x="405" y="589.45" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="305" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-47" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;POST&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt; / book {booking details, payment token}&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="270" y="592" width="118" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="416" y="618" as="sourcePoint" />
+            <mxPoint x="584" y="618" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="476" y="619" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-49" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center; background-color: rgb(236, 236, 236); float: none; display: inline !important;&quot;&gt;&lt;b style=&quot;forced-color-adjust: none;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 14px;&quot;&gt;POST&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center; background-color: rgb(236, 236, 236); float: none; display: inline !important;&quot;&gt;&lt;span&gt;&amp;nbsp;&lt;/span&gt;/ Xeni/ book {input details}&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="418" y="618" width="163" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-50" value="Booking confirmation&amp;nbsp;&lt;div&gt;and Charges&lt;/div&gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry x="0.1667" y="33" relative="1" as="geometry">
+            <mxPoint x="581" y="678" as="sourcePoint" />
+            <mxPoint x="413" y="678" as="targetPoint" />
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-51" value="" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" edge="1" parent="1" target="Z5eT6FOKD0qYVsjCwnTC-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="424" y="272" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="425" y="283" />
+              <mxPoint x="473" y="283" />
+              <mxPoint x="473" y="308" />
+            </Array>
+            <mxPoint x="429" y="302.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-52" value="" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="424" y="771" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="425" y="782" />
+              <mxPoint x="473" y="782" />
+              <mxPoint x="473" y="807" />
+            </Array>
+            <mxPoint x="412" y="807" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0.511;entryY=0.815;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="Z5eT6FOKD0qYVsjCwnTC-27">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="847.48" as="sourcePoint" />
+            <mxPoint x="925.5" y="847" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-54" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Post / &lt;/font&gt;&lt;/b&gt;payment {booking payment via virtual card}&amp;nbsp;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="529" y="843" width="278" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-55" value="payment confirmation" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry x="0.0291" y="23" relative="1" as="geometry">
+            <mxPoint x="915" y="916" as="sourcePoint" />
+            <mxPoint x="416" y="916" as="targetPoint" />
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-56" value="Final Booking&amp;nbsp;&lt;div&gt;+&lt;/div&gt;&lt;div&gt;Payment status&lt;/div&gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry x="0.0122" y="49" relative="1" as="geometry">
+            <mxPoint x="413" y="946" as="sourcePoint" />
+            <mxPoint x="249" y="946" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-57" value="Final Booking&amp;nbsp;&lt;div&gt;+&lt;/div&gt;&lt;div&gt;Payment status&lt;/div&gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry x="0.0122" y="49" relative="1" as="geometry">
+            <mxPoint x="246" y="969" as="sourcePoint" />
+            <mxPoint x="82" y="969" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z5eT6FOKD0qYVsjCwnTC-58" value="Show booking&amp;nbsp;&lt;div&gt;confirmation&lt;/div&gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry x="0.0122" y="49" relative="1" as="geometry">
+            <mxPoint x="76" y="1011" as="sourcePoint" />
+            <mxPoint x="-71" y="1011" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Components" id="4JZbsrwCKv_wNPeLHWet">
+    <mxGraphModel dx="1111" dy="431" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="y-KhmCMLfhGxMqL28TBq-1" value="&lt;b&gt;UI - Browser&lt;/b&gt;" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=4;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="60" y="40" width="250" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="zBS-itSSKQWLWiGBJyJ5-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="rNj0UiRb7ufqRbZ5OnWM-1" target="KhOEG2_ZYkj5wn_T_Kea-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rNj0UiRb7ufqRbZ5OnWM-1" value="ReactUI&lt;div&gt;TypeScript SPA&lt;/div&gt;" style="shape=module;align=left;spacingLeft=20;align=center;verticalAlign=top;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="90" y="80" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="KhOEG2_ZYkj5wn_T_Kea-1" value="Stripe.js&lt;div&gt;Secure Card Entry&lt;/div&gt;" style="shape=module;align=left;spacingLeft=20;align=center;verticalAlign=top;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="90" y="180" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="zL0b2V0_wT5G6aUI65Zt-1" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Card Tokenisation&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="170" y="140" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bPSfPqQhhXZUou-rteFq-1" value="&lt;b&gt;Backend NodeJs APIGateway&lt;/b&gt;" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=4;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="440" y="120" width="240" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="f1lAaFBDGT8O2XE6Nxhe-2" value="Node.js API Gateway" style="html=1;dropTarget=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="460" y="160" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="f1lAaFBDGT8O2XE6Nxhe-3" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" parent="f1lAaFBDGT8O2XE6Nxhe-2" vertex="1">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Payment Token&lt;/span&gt;" id="odW4vxg6LsQM3X9TU1Rq-2">
+          <mxCell style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="330" y="200" width="90" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="odW4vxg6LsQM3X9TU1Rq-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="KhOEG2_ZYkj5wn_T_Kea-1" target="f1lAaFBDGT8O2XE6Nxhe-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sI-SmDLsEdJuPpex7W8M-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.333;entryY=0.022;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="rNj0UiRb7ufqRbZ5OnWM-1" target="f1lAaFBDGT8O2XE6Nxhe-2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="105" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;HTTP Rest API Calls&lt;/span&gt;" id="sI-SmDLsEdJuPpex7W8M-2">
+          <mxCell style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="335" y="80" width="135" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="jRHRrV7vIWBbXEIOTBFn-1" value="&lt;b&gt;Backend - python FastAPI Business Layer&lt;/b&gt;" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=4;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="200" y="340" width="620" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="PpFvpQDp1ZvvIJvX21id-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.017;entryY=0.418;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="bPSfPqQhhXZUou-rteFq-1" target="jRHRrV7vIWBbXEIOTBFn-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;HTTP Rest/gRPC&lt;/span&gt;" id="PpFvpQDp1ZvvIJvX21id-2">
+          <mxCell style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="560" y="290" width="100" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="FJU8pK-Zo4iJ1pyOortv-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="LfaDjC6l5CeutcTfVo5d-1" target="nzCRFPAkpbrlK9br1Ykw-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FJU8pK-Zo4iJ1pyOortv-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="LfaDjC6l5CeutcTfVo5d-1" target="o0LUyXm3iL97b8kYmNO5-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="470" />
+              <mxPoint x="310" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FJU8pK-Zo4iJ1pyOortv-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="LfaDjC6l5CeutcTfVo5d-1" target="9uZtsFCw1SmOYkCTfl0f-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="470" />
+              <mxPoint x="710" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LfaDjC6l5CeutcTfVo5d-1" value="python FastAPI&lt;div&gt;BusinessLogic, pricing kernal, offer&lt;/div&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="350" y="380" width="320" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="LfaDjC6l5CeutcTfVo5d-2" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" parent="LfaDjC6l5CeutcTfVo5d-1" vertex="1">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="o0LUyXm3iL97b8kYmNO5-1" value="Pricing and Offer Engine" style="html=1;dropTarget=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="220" y="485" width="180" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="o0LUyXm3iL97b8kYmNO5-2" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" parent="o0LUyXm3iL97b8kYmNO5-1" vertex="1">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nzCRFPAkpbrlK9br1Ykw-1" value="Xeni Integration service" style="html=1;dropTarget=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="420" y="485" width="180" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="nzCRFPAkpbrlK9br1Ykw-2" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" parent="nzCRFPAkpbrlK9br1Ykw-1" vertex="1">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9uZtsFCw1SmOYkCTfl0f-1" value="Payment Integration Service&lt;div&gt;(TerraPay APIs)&lt;/div&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="620" y="485" width="180" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="9uZtsFCw1SmOYkCTfl0f-2" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" parent="9uZtsFCw1SmOYkCTfl0f-1" vertex="1">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;apply commissions and service charges&lt;/span&gt;" id="jpqpzxxKtCCDOFu8f64L-1">
+          <mxCell style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="213" y="449" width="245" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="Izqway0vwaYXlC4HRfW9-1" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="360" y="630" width="390" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Hj3p9sGaAAEnrUYV_p2E-1" value="&lt;b&gt;Extrenal Services&lt;/b&gt;" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=4;html=1;whiteSpace=wrap;" parent="Izqway0vwaYXlC4HRfW9-1" vertex="1">
+          <mxGeometry width="390" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="H9Agy69o1tUKphSVfCNy-1" value="Xeni Travel APIs" style="html=1;dropTarget=0;whiteSpace=wrap;" parent="Izqway0vwaYXlC4HRfW9-1" vertex="1">
+          <mxGeometry x="10" y="50" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="H9Agy69o1tUKphSVfCNy-2" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" parent="H9Agy69o1tUKphSVfCNy-1" vertex="1">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k-2WwufnwFcEUCe6yHzZ-1" value="TerraPay Payment&amp;nbsp;&lt;div&gt;APIS&lt;/div&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;" parent="Izqway0vwaYXlC4HRfW9-1" vertex="1">
+          <mxGeometry x="210" y="50" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="k-2WwufnwFcEUCe6yHzZ-2" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" parent="k-2WwufnwFcEUCe6yHzZ-1" vertex="1">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Izqway0vwaYXlC4HRfW9-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="nzCRFPAkpbrlK9br1Ykw-1" target="H9Agy69o1tUKphSVfCNy-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Izqway0vwaYXlC4HRfW9-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="9uZtsFCw1SmOYkCTfl0f-1" target="k-2WwufnwFcEUCe6yHzZ-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Search, Booking initiation&lt;/span&gt;" id="cA4qU39Ln8X3VuI5eCKp-1">
+          <mxCell style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="295" y="600" width="145" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Process Virtual Card Payments&lt;/span&gt;" id="cA4qU39Ln8X3VuI5eCKp-2">
+          <mxCell style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+            <mxGeometry x="650" y="600" width="170" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
